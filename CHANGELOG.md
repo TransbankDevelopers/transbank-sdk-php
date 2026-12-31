@@ -5,16 +5,13 @@ Todos los cambios notables a este proyecto serán documentados en este archivo.
 El formato está basado en [Keep a Changelog](http://keepachangelog.com/en/1.0.0/)
 y este proyecto adhiere a [Semantic Versioning](http://semver.org/spec/v2.0.0.html).
 
-## [6.0.0] - 2026-09-10
+## [6.0.0] - 2026-12-31
 
 Esta versión no tiene cambios en el comportamiento de las funcionalidades de la API.
 
-### Agrega
-
-- Se agrega soporte para la versión de PHP 8.4.
-
 ### Actualiza
 
+- La versión mínima de PHP soportada ahora es 8.4.
 - Se actualizan las dependencias necesarias para construir el SDK.
 
 ## [5.1.0] - 2025-06-17
